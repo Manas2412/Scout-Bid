@@ -1,0 +1,28 @@
+# --- Core backend ---
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+
+# --- Validation & configuration ---
+pydantic==2.10.4
+pydantic-settings==2.7.1
+
+# --- Database ---
+SQLAlchemy==2.0.36
+
+# --- Crawling & parsing ---
+playwright==1.49.1
+beautifulsoup4==4.12.3
+lxml==5.3.0
+python-dateutil==2.9.0.post0
+
+# --- Document ingestion (Phase 2, Increment 2) ---
+pypdf==5.1.0
+httpx==0.28.1  # also used by the tender-document fetcher (not just tests)
+
+# --- LLM enrichment (Phase 2, Increment 2 part B) ---
+boto3==1.35.90  # AWS Bedrock Runtime (imported lazily; not needed for tests)
+
+# --- Dev / tooling / tests ---
+pytest==8.3.4
+black==24.10.0
+ruff==0.8.6
