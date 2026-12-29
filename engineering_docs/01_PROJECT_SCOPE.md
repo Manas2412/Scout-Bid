@@ -2,7 +2,7 @@
 
 **Project:** AI-Powered Bid Discovery Agent
 **Phase:** 1 (POC)
-**Version:** 0.1
+**Version:** 0.2
 
 ## Objective
 
